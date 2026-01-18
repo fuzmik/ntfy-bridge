@@ -1,0 +1,17 @@
+services:
+  whale-bridge:
+    build: .
+    container_name: whale-ntfy-bridge
+    image: #change it
+    restart: always
+    ports:
+      - "3000:3000"
+    environment:
+      - NODE_ENV=production
+      - TZ=America/Los_Angeles
+    networks:
+      cosmos-whale-bridge:
+networks:
+  cosmos-whale-bridge:
+    name: cosmos-whale-bridge
+    external: true
