@@ -4,7 +4,7 @@ const app = express();
 app.use(express.json());
 
 const NTFY_TOPIC = 'whale-alerts';
-const NTFY_SERVER = 'https://.com';
+const NTFY_SERVER = 'http://172.16.0.19:80';
 
 app.post('/webhook/whale-alerts', async (req, res) => {
   try {
