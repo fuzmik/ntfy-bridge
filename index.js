@@ -3,7 +3,7 @@ const axios = require('axios');
 const app = express();
 app.use(express.json());
 
-const NTFY_SERVER = 'https://.com'; // Your ntfy server
+const NTFY_SERVER = 'http://host.docker.internal:80'; // Your ntfy server
 
 // Dynamic topic from URL path: /webhook/<topic>
 app.post('/webhook/:topic?', async (req, res) => {
